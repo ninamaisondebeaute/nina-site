@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Institut de Beauté & Formations Esthétiques à Crémieu | Nina Maison de Beauté</title>
-<meta name="description" content="Institut de beauté et centre de formation esthétique à Crémieu : soins du visage, onglerie, épilation. Réservez votre rendez-vous découverte en ligne.">
+<meta name="description" content="Institut de beauté et centre de formation esthétique à Crémieu : soins du visage, onglerie, épilation laser. Réservez votre prestation en ligne.">
 <link rel="canonical" href="https://ninamaisondebeaute.fr/">
 
 <!-- Open Graph / réseaux sociaux -->
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Nina — Maison de Beauté">
 <meta property="og:title" content="Institut de Beauté & Formations Esthétiques à Crémieu | Nina Maison de Beauté">
-<meta property="og:description" content="Institut de beauté et centre de formation esthétique à Crémieu : soins du visage, onglerie, épilation. Réservez votre rendez-vous découverte en ligne.">
+<meta property="og:description" content="Institut de beauté et centre de formation esthétique à Crémieu : soins du visage, onglerie, épilation laser. Réservez votre prestation en ligne.">
 <meta property="og:url" content="https://ninamaisondebeaute.fr/">
 <meta name="twitter:card" content="summary">
 
@@ -290,7 +290,7 @@
   }
 
   /* FORMATION SECTION (tan theme) */
-  .sec-formations{background:var(--cream-deep);}
+  .sec-formations{background:var(--cream);}
   .sec-formations .eyebrow, .sec-formations .eyebrow::before{color:var(--tan-deep); background:var(--tan-deep);}
   .formation-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;}
   @media(max-width:860px){ .formation-grid{grid-template-columns:1fr; gap:36px;} }
@@ -390,7 +390,7 @@
   .form-note{font-size:11.5px; opacity:0.6; margin-top:10px;}
 
   /* INSTITUT (taupe theme) */
-  .sec-institut{background:var(--cream);}
+  .sec-institut{background:var(--cream-deep);}
   .sec-institut .eyebrow, .sec-institut .eyebrow::before{color:var(--taupe); background:var(--taupe);}
   .services-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:20px;}
   @media(max-width:980px){ .services-grid{grid-template-columns:repeat(2,1fr);} }
@@ -425,6 +425,24 @@
   }
   .price-cat summary .toggle-ico{font-family:'Inter',sans-serif; font-weight:400; font-size:22px; color:var(--taupe); line-height:1;}
   .price-cat[open] summary .toggle-ico{transform:rotate(45deg); display:inline-block;}
+  .price-cat summary .badge-new{font-family:'Inter',sans-serif; font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; background:var(--taupe-deep); color:var(--paper); padding:3px 8px; border-radius:99px; white-space:nowrap;}
+  .price-cat[id]{scroll-margin-top:96px;}
+  .promo-bar{background:var(--taupe-deep); color:var(--paper); text-align:center; font-size:14px; line-height:1.5; padding:10px 16px;}
+  .promo-bar .promo-tag{display:inline-block; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; background:var(--paper); color:var(--taupe-deep); padding:3px 9px; border-radius:99px; margin-right:10px;}
+  .promo-bar a{color:var(--paper); font-weight:700; text-decoration:underline; text-underline-offset:3px; white-space:nowrap; margin-left:6px;}
+  .price-cat summary .sum-left{flex-wrap:wrap; row-gap:8px;}
+  .promo-bar .promo-line{margin:0;}
+  .promo-bar .promo-line + .promo-line{margin-top:4px;}
+  .club-block .eyebrow, .club-block .eyebrow::before{color:var(--tan); background:none;}
+  .club-block .eyebrow::before{background:var(--tan);}
+  .club-points{list-style:none; padding:0; margin:20px 0 0; display:flex; flex-direction:column; gap:10px; font-size:15px;}
+  .club-points li{padding-left:24px; position:relative;}
+  .club-points li::before{content:'✓'; position:absolute; left:0; color:var(--tan); font-weight:700;}
+  .club-soins-title{margin-top:24px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; opacity:0.8;}
+  .club-soins{list-style:none; padding:0; margin:10px 0 0; display:grid; gap:6px; font-size:13.5px; opacity:0.9;}
+  .club-block{scroll-margin-top:96px;}
+  .price-cat summary .count{white-space:nowrap;}
+  .price-cat .cat-note{font-size:13px; color:var(--ink-soft); margin:0 2px 14px; line-height:1.5;}
   .price-list{list-style:none; margin:0; padding:2px 2px 22px; display:flex; flex-direction:column; gap:10px;}
   .price-list li{display:flex; justify-content:space-between; gap:14px; font-size:14px; border-bottom:1px dashed var(--line); padding-bottom:8px;}
   .price-list li .p{font-weight:700; color:var(--taupe); white-space:nowrap;}
@@ -576,12 +594,17 @@
 
 <a href="#main" class="skip-link">Aller au contenu</a>
 
+<div class="promo-bar" role="region" aria-label="Nouveautés">
+  <p class="promo-line"><span class="promo-tag">Nouveauté</span>L'épilation laser est arrivée à l'institut.<a href="#laser-femme" id="promoLaser">Voir les tarifs</a></p>
+  <p class="promo-line">Découvrez aussi le Club Nina : un abonnement bien-être à seulement 39&nbsp;€ par mois.<a href="#club-nina" id="promoClub">Je m'abonne</a></p>
+</div>
+
 <header class="site-nav">
   <div class="nav-inner">
     <a href="#top" class="brand"><img class="brand-logo" src="data:image/png;base64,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zz+jRo0aaN26NWrVqpVw/R08eBBLly7Fjh07ULNmTbRu3Trh+lm7di2+++47NGvWDKeccsox369YsQKbN29G+/bti5XneN6LQpRSyM7OxmmnnYbatWsXq3yRaNSoEU4//fS0lgsAqlSpgkaNGqFevXolqkzJaC/r16/HmjVr0LJly7DlW716NTZu3IhWrVqhTp06Raa3detWLFu2LOpvcnJy0LZt24Sex+mnn44lS5Yc+b9t27bIycmRjjoRmPk6x3EuLWvlMsY4pph07NjRADANGjQwruuG/c2wYcMMAAPArFixIqH7BAIB07RpUwPAtG7dOuH8ep5nAJi6devGfe2TTz5pqlSpcqQsAIzP5zOXX3652bRpU1xp7du3zwwcONBUqFDhqPSIyNxyyy1m165dcefvoYceMgBMvXr1zM6dO4/5/rbbbjMAzJw5c0yqKXwvQv+UUqZr164JvQeF5Yv0d9ddd2WsXADMBRdcYLZs2VIiypSs9vLUU08ZAGbMmDFhv7/rrrsMAPP222/HlN6ECROilheAufTSS5PyPACY6dOnF/eRO2Wt33cc5yoiaiMWXxLYtGkTxo8fj1tuueUYi2bEiBHFTn/27NlYu3YtsrKy8OWXX2LRokXo1KlT2so3YcIEPProo8jOzsbgwYNRp04drF+/HtOnT8fcuXORlZUVc1q7d+9G586dsXLlStSrVw833ngjGjRogK1bt2LixIl47bXX8Mknn2DhwoU44YQT4s7rli1bcPPNN+Pdd9/N+Hvx5JNPHrEud+3ahdmzZ+Ojjz5Chw4dMHv2bHTu3DnuNPv27YuOHTse83nLli3TVq5nn332SLn27t2LcePGYf78+bjtttswe/bsjJcp0+0lEu3bt8eYMWOO/D9s2DB8//33GDJkCKpXrw4AqF+/frHes2DOOuss6ZzF4kudxVe5cmXTsGFD43neUd+PGDHCADhiKSVq8XXp0sVorc2bb75pAJiePXum1eLr27evAWAGDx58THoLFy6MK62ePXsaAObyyy83Bw4cOOq7w4cPm969ex+xIBKxHpRSBoD5+9//nnGL77vvvjvmuxdeeMEAMDk5OWbfvn1xl++f//ynyRSRyrVlyxYDwJxwwgkJPbNklylZ7SXZFl8o7du3NwDMDz/8kPT3LEmUG4tPnFsSIDc3F99//z0mTJhw5LO8vDwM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" alt="Nina - Maison de Beauté"></a>
     <nav class="primary" aria-label="Navigation principale">
-      <a class="nav-tab nav-tab-formations" href="#formations">Formations</a>
       <a class="nav-tab nav-tab-institut" href="#institut">Institut</a>
+      <a class="nav-tab nav-tab-formations" href="#formations">Formations</a>
       <a class="nav-tab nav-tab-boutique" href="#boutique">Boutique</a>
       <a class="nav-contact-link" href="#contact">Contact</a>
     </nav>
@@ -596,8 +619,8 @@
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#formations">Formations</a>
     <a href="#institut">Institut & Soins</a>
+    <a href="#formations">Formations</a>
     <a href="#boutique">Boutique</a>
     <a href="#contact">Contact</a>
     <a href="tel:0955426199">09 55 42 61 99</a>
@@ -626,8 +649,8 @@
     <p class="hero-slogan script">L'art du soin, transmis<br> par celles qui le pratiquent chaque jour</p>
     <p class="lede">Institut de beauté et centre de formation à Crémieu : nous accompagnons les particulières en quête de bien-être et les professionnelles de l'esthétique qui veulent monter en compétence, dans un cadre réel — pas seulement en salle de classe.</p>
     <div class="hero-ctas">
+      <a href="#institut" class="btn btn-taupe">Réserver ma prestation à l'institut</a>
       <a href="#formations" class="btn btn-tan">Découvrir nos formations professionnelles</a>
-      <a href="#institut" class="btn btn-taupe">Réserver un soin découverte</a>
     </div>
     <div class="hero-sub-links">
       <a href="#boutique">Voir la boutique de produits →</a>
@@ -645,17 +668,17 @@
       <p class="desc">Formation, institut ou boutique : chaque activité a sa propre identité, avec le même savoir-faire derrière chacune.</p>
     </div>
     <div class="doors doors-equal">
+      <div class="door d-institut">
+        <div class="door-num">01 — Particulières</div>
+        <h3>Institut de beauté</h3>
+        <p>Soins du visage, massages, minceur, épilation (cire, laser, électrique), maquillage permanent, onglerie. Réservez votre prestation à l'institut, en ligne.</p>
+        <a class="door-cta" href="#institut">Prendre rendez-vous <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
       <div class="door">
-        <div class="door-num">01 — Professionnelles</div>
+        <div class="door-num">02 — Professionnelles</div>
         <h3>Formations esthétique</h3>
         <p>Perfectionnement, reconversion ou création d'institut : formez-vous aux techniques signature de Nina, en petit groupe, dans un institut qui fonctionne réellement au quotidien.</p>
         <a class="door-cta" href="#formations">Voir le programme <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <div class="door d-institut">
-        <div class="door-num">02 — Particulières</div>
-        <h3>Institut de beauté</h3>
-        <p>Soins du visage, minceur, épilation, maquillage permanent, onglerie. Réservez un rendez-vous découverte pour un premier diagnostic personnalisé.</p>
-        <a class="door-cta" href="#institut">Prendre rendez-vous <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="door d-boutique">
         <div class="door-num">03 — À emporter</div>
@@ -667,10 +690,385 @@
   </div>
 </section>
 
+<!-- INSTITUT (taupe theme) -->
+<section class="sec-institut" id="institut" aria-labelledby="institut-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Salle 01 · L'institut</div>
+      <h2 id="institut-title">Institut de Beauté à Crémieu</h2>
+      <p class="tagline" style="color:var(--taupe);">« Prenez soin de vous, vous le méritez. »</p>
+      <p class="desc">Diagnostic personnalisé, conseils adaptés à votre peau et à vos objectifs : une première consultation est la meilleure porte d'entrée pour rencontrer l'équipe et définir votre rituel beauté.</p>
+    </div>
+
+    <div class="why-row" style="margin-bottom:44px;">
+      <div class="item">
+        <span class="ico2" style="background:var(--taupe);"><svg viewBox="0 0 24 24" fill="none" stroke="#211C15" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8 15c1 1.2 2.4 2 4 2s3-.8 4-2"/></svg></span>
+        Soins visage &amp; corps
+      </div>
+      <div class="item">
+        <span class="ico2" style="background:var(--taupe);"><svg viewBox="0 0 24 24" fill="none" stroke="#211C15" stroke-width="1.6"><path d="M7 11a5 5 0 0 1 10 0v3a5 5 0 0 1-10 0z"/><path d="M9 9c1-1 5-1 6 0"/></svg></span>
+        Massages bien-être
+      </div>
+      <div class="item">
+        <span class="ico2" style="background:var(--taupe);"><svg viewBox="0 0 24 24" fill="none" stroke="#211C15" stroke-width="1.6"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg></span>
+        Regard &amp; beauté
+      </div>
+    </div>
+
+    <div class="institut-cta-row" style="margin-top:0;">
+      <p>Créneaux disponibles en temps réel sur notre agenda en ligne.</p>
+      <a href="https://www.planity.com/nina-maison-de-beaute-38460-cremieu" target="_blank" rel="noopener" class="btn btn-outline-light">Réserver sur Planity</a>
+    </div>
+
+    <div class="price-block">
+      <div class="price-block-head">
+        <h3>La carte des prestations</h3>
+        <span class="hint">Cliquez une catégorie pour dérouler le détail</span>
+      </div>
+
+      <div class="price-accordion">
+
+        <details class="price-cat" id="laser-femme" open>
+          <summary><span class="sum-left">Épilation laser femme <span class="badge-new">Nouveau</span> <span class="count">20 prestations</span></span><span class="toggle-ico">+</span></summary>
+          <p class="cat-note">Tarifs indiqués à la séance. Un rendez-vous bilan est obligatoire avant de commencer une cure.</p>
+          <ul class="price-list">
+            <li><span class="l">RDV BILAN OBLIGATOIRE AVANT COMMENCEMENT D&#x27;UNE CURE — 45 min</span><span class="p">30 €</span></li>
+            <li><span class="l">Menton — 20 min</span><span class="p">35 €</span></li>
+            <li><span class="l">Nuque — 30 min</span><span class="p">55 €</span></li>
+            <li><span class="l">Pattes — 20 min</span><span class="p">49 €</span></li>
+            <li><span class="l">Aisselles — 30 min</span><span class="p">45 €</span></li>
+            <li><span class="l">Bras entiers — 30 min</span><span class="p">119 €</span></li>
+            <li><span class="l">Avant bras et Mains — 30 min</span><span class="p">99 €</span></li>
+            <li><span class="l">Bras supérieurs (sauf épaules) — 30 min</span><span class="p">79 €</span></li>
+            <li><span class="l">Mains — 20 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Aréoles seins — 15 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Ligne ventre — 15 min</span><span class="p">59 €</span></li>
+            <li><span class="l">Bas dos — 30 min</span><span class="p">100 €</span></li>
+            <li><span class="l">Maillot classique — 30 min</span><span class="p">50 €</span></li>
+            <li><span class="l">Maillot échancré ou intégral — 30 min</span><span class="p">75 €</span></li>
+            <li><span class="l">Sillon inter fessier — 20 min</span><span class="p">25 €</span></li>
+            <li><span class="l">Fesses — 30 min</span><span class="p">99 €</span></li>
+            <li><span class="l">Cuisses — 45 min</span><span class="p">125 €</span></li>
+            <li><span class="l">Demi-jambes (genoux/pieds compris) — 45 min</span><span class="p">125 €</span></li>
+            <li><span class="l">Jambes entières (pieds compris) — 1h</span><span class="p">240 €</span></li>
+            <li><span class="l">Pieds — 15 min</span><span class="p">40 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat" id="laser-homme">
+          <summary><span class="sum-left">Épilation laser homme <span class="badge-new">Nouveau</span> <span class="count">15 prestations</span></span><span class="toggle-ico">+</span></summary>
+          <p class="cat-note">Tarifs indiqués à la séance.</p>
+          <ul class="price-list">
+            <li><span class="l">Barbe entière — 35 min</span><span class="p">105 €</span></li>
+            <li><span class="l">Pommettes — 30 min</span><span class="p">50 €</span></li>
+            <li><span class="l">Inter sourcils — 15 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Nez — 15 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Oreilles — 15 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Col de chemise — 35 min</span><span class="p">50 €</span></li>
+            <li><span class="l">Tour de cou — 30 min</span><span class="p">75 €</span></li>
+            <li><span class="l">Nuque — 20 min</span><span class="p">55 €</span></li>
+            <li><span class="l">Épaules — 30 min</span><span class="p">95 €</span></li>
+            <li><span class="l">Aisselles — 20 min</span><span class="p">45 €</span></li>
+            <li><span class="l">Avant bras &amp; Mains — 40 min</span><span class="p">99 €</span></li>
+            <li><span class="l">Mains — 30 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Torse — 30 min</span><span class="p">100 €</span></li>
+            <li><span class="l">Ventre — 30 min</span><span class="p">100 €</span></li>
+            <li><span class="l">Bas du dos — 30 min</span><span class="p">90 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Consultations <span class="count">5 consultations</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Consultation épilation laser — 45 min</span><span class="p">30 €</span></li>
+            <li><span class="l">Consultation épilation électrique — 30 min</span><span class="p">30 €</span></li>
+            <li><span class="l">Consultation maquillage permanent — 25 min</span><span class="p">Offerte</span></li>
+            <li><span class="l">Consultation minceur — 30 min</span><span class="p">Offerte</span></li>
+            <li><span class="l">Consultation visage — 30 min</span><span class="p">Offerte</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Soins du visage <span class="count">11 soins</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Soin du visage technique &amp; personnalisé — 1h</span><span class="p">70 €</span></li>
+            <li><span class="l">Soin du visage technique &amp; personnalisé — 1h15</span><span class="p">85 €</span></li>
+            <li><span class="l">Hydraskin — 45 min</span><span class="p">75 €</span></li>
+            <li><span class="l">Peeling — 45 min</span><span class="p">85 €</span></li>
+            <li><span class="l">Kobido - massage liftant — 45 min</span><span class="p">69 €</span></li>
+            <li><span class="l">Massage Mukha Abhyanga - massage ayurvédique du visage — 30 min</span><span class="p">45 €</span></li>
+            <li><span class="l">Drainage visage — 20 min</span><span class="p">32 €</span></li>
+            <li><span class="l">Shirotchampi - massage crânien — 20 min</span><span class="p">32 €</span></li>
+            <li><span class="l">Radiofréquence global soin anti-âge Bloomea — 45 min</span><span class="p">85 €</span></li>
+            <li><span class="l">Macro-exfoliation Bloomea — 35 min</span><span class="p">90 €</span></li>
+            <li><span class="l">Macro-exfoliation + radiofréquence Bloomea — 1h</span><span class="p">140 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Bloomea &amp; radiofréquence <span class="count">9 soins</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Macro-exfoliation + microvibration - La Fontaine // VISAGE — 35 min</span><span class="p">90 €</span></li>
+            <li><span class="l">Macro-exfoliation + microvibration - La Fontaine // CORPS — 35 min</span><span class="p">90 €</span></li>
+            <li><span class="l">Macro-exfoliation + microvibrations + radiofréquence — 1h</span><span class="p">140 €</span></li>
+            <li><span class="l">Radiofréquence Neocare - Tecar visage - global anti-âge — 45 min</span><span class="p">85 €</span></li>
+            <li><span class="l">Neocare - Tecar corps - anti-cellulite — 25 min</span><span class="p">48 €</span></li>
+            <li><span class="l">Neocare - Tecar corps - anti-cellulite — 40 min</span><span class="p">76 €</span></li>
+            <li><span class="l">Neocare - Tecar corps - zone bras - relâchement cutané — 25 min</span><span class="p">48 €</span></li>
+            <li><span class="l">Neocare - Tecar corps - zone ventre ou jambes - relâchement cutané — 40 min</span><span class="p">76 €</span></li>
+            <li><span class="l">Neocare - vergetures — 25 min</span><span class="p">48 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Minceur &amp; silhouette <span class="count">12 soins</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Maderothérapie — 45 min</span><span class="p">75 €</span></li>
+            <li class="sub"><span class="l">Cure de 6 séances — 45 min</span><span class="p">430 €</span></li>
+            <li class="sub"><span class="l">Cure de 10 séances — 45 min</span><span class="p">690 €</span></li>
+            <li><span class="l">Drainage corps — 45 min</span><span class="p">70 €</span></li>
+            <li class="sub"><span class="l">Cure de 6 séances — 45 min</span><span class="p">390 €</span></li>
+            <li class="sub"><span class="l">Cure de 10 séances — 45 min</span><span class="p">630 €</span></li>
+            <li><span class="l">Soin jambes légères — 40 min</span><span class="p">70 €</span></li>
+            <li><span class="l">Pressothérapie — 30 min</span><span class="p">20 €</span></li>
+            <li class="sub"><span class="l">Cure de 10 séances — 30 min</span><span class="p">180 €</span></li>
+            <li><span class="l">Bilan Oracle - soins et conseils - minceur — 30 min</span><span class="p">29 €</span></li>
+            <li><span class="l">Radiofréquence Bloomea — 40 min</span><span class="p">76 €</span></li>
+            <li><span class="l">Radiofréquence Bloomea — 20 min</span><span class="p">48 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Massages &amp; rituels <span class="count">10 prestations</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Massage du dos — 20 min</span><span class="p">29 €</span></li>
+            <li><span class="l">Massage détente — 30 min</span><span class="p">45 €</span></li>
+            <li><span class="l">Massage détente — 45 min</span><span class="p">59 €</span></li>
+            <li><span class="l">Massage signature Nina — 1h</span><span class="p">79 €</span></li>
+            <li><span class="l">Forfait 5 massages de 60 min — 1h</span><span class="p">320 €</span></li>
+            <li><span class="l">Rituel Nina (1 soin du corps &amp; 1 soin du visage) — 1h30</span><span class="p">120 €</span></li>
+            <li><span class="l">Rituels fascias - Vitalité — 1h</span><span class="p">90 €</span></li>
+            <li><span class="l">Rituel fascias - Réconfort — 1h</span><span class="p">95 €</span></li>
+            <li><span class="l">Rituel fascias - Harmonie — 1h15</span><span class="p">100 €</span></li>
+            <li><span class="l">Rituel fascias - Sérénité — 1h30</span><span class="p">115 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Regard HD — cils &amp; sourcils <span class="count">6 soins</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Rehaussement de cils + teinture — 1h15</span><span class="p">75 €</span></li>
+            <li><span class="l">Rehaussement de sourcils - brow lift — 45 min</span><span class="p">59 €</span></li>
+            <li><span class="l">Restructuration de sourcil avec teinture — 35 min</span><span class="p">35 €</span></li>
+            <li><span class="l">Teinture de cils ou sourcils — 15 min</span><span class="p">18 €</span></li>
+            <li><span class="l">Restructuration des sourcils sans teinture — 25 min</span><span class="p">29 €</span></li>
+            <li><span class="l">Soin spécifique yeux — 3 séances de 30 min</span><span class="p">250 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Épilations à la cire &amp; au fil <span class="count">20 prestations</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Sourcils au fil — 20 min</span><span class="p">16 €</span></li>
+            <li><span class="l">Lèvres au fil — 20 min</span><span class="p">16 €</span></li>
+            <li><span class="l">Menton au fil — 10 min</span><span class="p">12 €</span></li>
+            <li><span class="l">Menton — 10 min</span><span class="p">9 €</span></li>
+            <li><span class="l">Sourcils (création &amp; entretien) — 15 min</span><span class="p">15 €</span></li>
+            <li><span class="l">Lèvres — 15 min</span><span class="p">12 €</span></li>
+            <li><span class="l">Joues — 15 min</span><span class="p">11 €</span></li>
+            <li><span class="l">Maillot intégral — 30 min</span><span class="p">33 €</span></li>
+            <li><span class="l">Maillot échancré — 25 min</span><span class="p">29 €</span></li>
+            <li><span class="l">Maillot simple — 15 min</span><span class="p">20 €</span></li>
+            <li><span class="l">Aisselles — 15 min</span><span class="p">19 €</span></li>
+            <li><span class="l">Bras — 20 min</span><span class="p">23 €</span></li>
+            <li><span class="l">1/2 dos — 15 min</span><span class="p">19 €</span></li>
+            <li><span class="l">Cuisses — 15 min</span><span class="p">23 €</span></li>
+            <li><span class="l">1/2 jambes — 15 min</span><span class="p">22 €</span></li>
+            <li><span class="l">Jambes complètes — 30 min</span><span class="p">33 €</span></li>
+            <li><span class="l">Restructuration des sourcils — 35 min</span><span class="p">35 €</span></li>
+            <li><span class="l">Aisselles + maillot simple + jambes complètes — 1h</span><span class="p">62 €</span></li>
+            <li><span class="l">Maillot simple + jambes complètes — 50 min</span><span class="p">48 €</span></li>
+            <li><span class="l">Aisselles + maillot intégral + jambes complètes — 1h</span><span class="p">70 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Épilation électrique <span class="count">4 séances</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Séance d&#x27;épilation électrique — 15 min</span><span class="p">45 €</span></li>
+            <li><span class="l">Séance d&#x27;épilation électrique — 30 min</span><span class="p">75 €</span></li>
+            <li><span class="l">Séance d&#x27;épilation électrique — 45 min</span><span class="p">90 €</span></li>
+            <li><span class="l">Séance d&#x27;épilation électrique — 1h</span><span class="p">120 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Ongles mains &amp; pieds <span class="count">14 soins</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Vernis semi-permanent + manucure hybride MAINS — 1h</span><span class="p">36 €</span></li>
+            <li><span class="l">Vernis semi-permanent + manucure hybride PIEDS — 1h</span><span class="p">36 €</span></li>
+            <li><span class="l">Ongles naturels en gel + manucure hybride — 1h15</span><span class="p">52 €</span></li>
+            <li><span class="l">Rallongement en gel — 1h30</span><span class="p">62 €</span></li>
+            <li><span class="l">Remplissage + manucure hybride (2 semaines) — 1h15</span><span class="p">40 €</span></li>
+            <li><span class="l">Remplissage + manucure hybride (3 semaines) — 1h15</span><span class="p">42 €</span></li>
+            <li><span class="l">Remplissage + manucure hybride (4 semaines) — 1h15</span><span class="p">45 €</span></li>
+            <li><span class="l">Remplissage + manucure hybride (5 semaines) — 1h15</span><span class="p">50 €</span></li>
+            <li><span class="l">Dépose + sérum fortifiant — 20 min</span><span class="p">22 €</span></li>
+            <li><span class="l">Soin des ongles (limage + retrait des cuticules + huile cuticule) — 30 min</span><span class="p">25 €</span></li>
+            <li><span class="l">Soin des mains — 50 min</span><span class="p">60 €</span></li>
+            <li><span class="l">Soin des pieds — 30 min</span><span class="p">45 €</span></li>
+            <li><span class="l">Soin des pieds + vernis semi-permanent — 1h</span><span class="p">69 €</span></li>
+            <li><span class="l">Supplément french — 10 min</span><span class="p">5 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Maquillage permanent <span class="count">5 techniques</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Sourcils parfaits - microshading / poil à poil / mixte — 2h30</span><span class="p">340 €</span></li>
+            <li class="sub"><span class="l">Retouche annuelle sourcils — 1h30</span><span class="p">180 €</span></li>
+            <li><span class="l">Liner poudré — 2h30</span><span class="p">290 €</span></li>
+            <li class="sub"><span class="l">Retouche annuelle liner poudré — 1h</span><span class="p">150 €</span></li>
+            <li><span class="l">Ras de cils haut + bas — 1h</span><span class="p">300 €</span></li>
+            <li><span class="l">Ras de cils haut — 40 min</span><span class="p">180 €</span></li>
+            <li><span class="l">Ras de cils bas — 40 min</span><span class="p">150 €</span></li>
+            <li class="sub"><span class="l">Retouche annuelle ras de cils haut + bas — 40 min</span><span class="p">120 €</span></li>
+            <li><span class="l">Velvet lips — 2h30</span><span class="p">340 €</span></li>
+            <li class="sub"><span class="l">Retouche annuelle Velvet Lips — 2h</span><span class="p">190 €</span></li>
+            <li><span class="l">Contour de bouche — 1h30</span><span class="p">190 €</span></li>
+            <li class="sub"><span class="l">Retouche annuelle contour de bouche — 1h30</span><span class="p">180 €</span></li>
+            <li><span class="l">Retouche &amp; suivi - 6 à 8 semaines — 1h</span><span class="p">70 €</span></li>
+            <li><span class="l">Retouche 6 mois Velvet Lips, liner &amp; sourcils — 1h30</span><span class="p">100 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Maquillage <span class="count">4 prestations</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Maquillage jour / simple — 30 min</span><span class="p">50 €</span></li>
+            <li><span class="l">Maquillage soirée — 45 min</span><span class="p">70 €</span></li>
+            <li><span class="l">Maquillage mariée — 1h</span><span class="p">110 €</span></li>
+            <li><span class="l">Maquillage mariée + 1 essai — 1h</span><span class="p">160 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Maman &amp; enfants <span class="count">7 soins</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Massage femme enceinte — 1h</span><span class="p">75 €</span></li>
+            <li><span class="l">Atelier massage bébé — 45 min</span><span class="p">60 €</span></li>
+            <li><span class="l">Rituel du Prince / Princesse (3-6 ans) — 30 min</span><span class="p">30 €</span></li>
+            <li><span class="l">Rituel Super Héros / Jolie Ballerine (6-8 ans) — 30 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Little Gourmandise (8-10 ans) — 35 min</span><span class="p">45 €</span></li>
+            <li><span class="l">Rituel Divin (10-14 ans) — 45 min</span><span class="p">60 €</span></li>
+            <li><span class="l">Spa Party (anniversaire entre copines) — 1h30</span><span class="p">150 €</span></li>
+          </ul>
+        </details>
+
+        <details class="price-cat">
+          <summary><span class="sum-left">Hommes — soins &amp; épilations <span class="count">15 prestations</span></span><span class="toggle-ico">+</span></summary>
+          <ul class="price-list">
+            <li><span class="l">Sourcils — 15 min</span><span class="p">15 €</span></li>
+            <li><span class="l">Nez - Oreilles — 10 min</span><span class="p">10 €</span></li>
+            <li><span class="l">Aisselles — 20 min</span><span class="p">18 €</span></li>
+            <li><span class="l">Torse ou dos complet — 30 min</span><span class="p">29 €</span></li>
+            <li><span class="l">Épaules — 15 min</span><span class="p">18 €</span></li>
+            <li><span class="l">Bras complet — 25 min</span><span class="p">25 €</span></li>
+            <li><span class="l">Demi-jambes — 25 min</span><span class="p">28 €</span></li>
+            <li><span class="l">Jambes complètes — 40 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Soin du visage express — 30 min</span><span class="p">35 €</span></li>
+            <li><span class="l">Soin purifiant / hydratant — 1h</span><span class="p">70 €</span></li>
+            <li><span class="l">Soin anti-âge — 1h15</span><span class="p">85 €</span></li>
+            <li><span class="l">Nettoyage dos / purifiant — 45 min</span><span class="p">60 €</span></li>
+            <li><span class="l">Massage du dos — 30 min</span><span class="p">40 €</span></li>
+            <li><span class="l">Massage californien — 1h</span><span class="p">79 €</span></li>
+            <li><span class="l">Détente premium homme — 1h30</span><span class="p">120 €</span></li>
+          </ul>
+        </details>
+
+      </div>
+
+      <p class="partners-note">Soins réalisés avec les gammes professionnelles Mesoestetic et Bloomea.</p>
+
+      <div class="gift-row">
+        <p>Envie d'offrir un moment de détente ? Les bons cadeaux sont disponibles en institut, en ligne ou par téléphone.</p>
+        <a href="https://www.planity.com/nina-maison-de-beaute-38460-cremieu" target="_blank" rel="noopener" class="btn btn-taupe">J'achète un bon cadeau</a>
+      </div>
+    </div>
+
+    <div class="lead-block club-block" id="club-nina">
+      <div class="lead-grid">
+        <div>
+          <div class="eyebrow">Club Nina</div>
+          <h3 style="margin-top:14px;">Un abonnement bien-être à seulement 39&nbsp;€ par mois</h3>
+          <ul class="club-points">
+            <li><strong>Un soin par mois</strong>, à choisir parmi 7 soins</li>
+            <li><strong>-10&nbsp;%</strong> sur la carte de prestations, hors cures et laser</li>
+          </ul>
+          <p class="club-soins-title">Les 7 soins au choix</p>
+          <ul class="club-soins">
+            <li>Shirotchampi (massage crânien) — 20 min</li>
+            <li>Vernis semi-permanent — 45 min</li>
+            <li>Massage du dos — 25 min</li>
+            <li>Massage des jambes — 25 min</li>
+            <li>Restructuration de sourcils — 35 min</li>
+            <li>Soin du visage express — 30 min</li>
+            <li>Massage du ventre — 20 min</li>
+          </ul>
+        </div>
+        <form class="lead-form" id="clubForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="5d97c7c3-d844-4b9c-a59e-3c8b4c426258">
+          <input type="hidden" name="from_name" value="Site Nina Maison de Beauté">
+          <input type="hidden" name="subject" value="Demande d'abonnement Club Nina">
+          <input type="checkbox" name="botcheck" id="c-botcheck" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="field-row">
+            <div><label for="c-nom">Nom</label><input type="text" id="c-nom" name="nom" required></div>
+            <div><label for="c-tel">Téléphone</label><input type="tel" id="c-tel" name="telephone" required></div>
+          </div>
+          <div><label for="c-email">E-mail</label><input type="email" id="c-email" name="email" required></div>
+          <div>
+            <label for="c-soin">Soin souhaité pour le premier mois</label>
+            <select id="c-soin" name="soin_premier_mois">
+              <option>Shirotchampi (massage crânien)</option>
+              <option>Vernis semi-permanent</option>
+              <option>Massage du dos</option>
+              <option>Massage des jambes</option>
+              <option>Restructuration de sourcils</option>
+              <option>Soin du visage express</option>
+              <option>Massage du ventre</option>
+              <option>Je ne sais pas encore, conseillez-moi</option>
+            </select>
+          </div>
+          <div><label for="c-message">Votre message (optionnel)</label><textarea id="c-message" name="message" placeholder="Une question, une précision..."></textarea></div>
+          <button type="submit" class="btn btn-tan">Je m'abonne au Club Nina</button>
+          <p class="form-note" id="clubStatus" role="status" aria-live="polite">En envoyant ce formulaire, votre demande d'abonnement nous parvient directement : nous vous recontactons pour la finaliser. Vos données ne servent qu'à traiter votre demande (voir la <a href="/politique-de-confidentialite.html" style="text-decoration:underline;">politique de confidentialité</a>).</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="discover-strip">
+      <div class="discover-copy">
+        <div class="eyebrow">Prendre rendez-vous</div>
+        <h3>Venez rencontrer l'institut</h3>
+        <p>19 Grande Rue de la Halle, en plein cœur de la cité médiévale de Crémieu. Une première consultation permet d'évaluer votre peau, de comprendre vos attentes et de vous orienter vers le soin le plus adapté — sans pression.</p>
+        <a href="https://www.planity.com/nina-maison-de-beaute-38460-cremieu" target="_blank" rel="noopener" class="btn btn-taupe">Réserver ma prestation à l'institut</a>
+      </div>
+      <div class="discover-map">
+        <div class="map-consent" id="mapConsent">
+          <p class="map-consent-title">Carte de localisation</p>
+          <p class="map-consent-text">19 Grande Rue de la Halle, 38460 Crémieu. La carte est fournie par Google Maps : elle ne se charge qu'après votre clic.</p>
+          <button type="button" class="btn btn-taupe" id="mapLoad">Afficher la carte</button>
+          <a class="map-consent-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=19+Grande+Rue+de+la+Halle,+38460+Cr%C3%A9mieu" target="_blank" rel="noopener">Ouvrir l'itinéraire dans Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FORMATIONS (tan theme, priority) -->
 <section class="sec-formations" id="formations" aria-labelledby="formations-title">
   <div class="wrap">
-    <div class="eyebrow">Salle 01 · L'atelier formation</div>
+    <div class="eyebrow">Salle 02 · L'atelier formation</div>
     <div class="formation-grid" style="margin-top:14px;">
       <div>
         <h2 id="formations-title" style="font-size:clamp(28px,3.8vw,44px);">Formations esthétiques professionnelles à Crémieu</h2>
@@ -904,213 +1302,6 @@
           <button type="submit" class="btn btn-tan">Recevoir le programme</button>
           <p class="form-note" id="formationStatus" role="status" aria-live="polite">En envoyant ce formulaire, ta demande nous parvient directement : nous te répondons sous 48h.</p>
         </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- INSTITUT (taupe theme) -->
-<section class="sec-institut" id="institut" aria-labelledby="institut-title">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Salle 02 · L'institut</div>
-      <h2 id="institut-title">Institut de Beauté à Crémieu</h2>
-      <p class="tagline" style="color:var(--taupe);">« Prenez soin de vous, vous le méritez. »</p>
-      <p class="desc">Diagnostic personnalisé, conseils adaptés à votre peau et à vos objectifs : le rendez-vous découverte est la meilleure porte d'entrée pour rencontrer l'équipe et définir votre rituel beauté.</p>
-    </div>
-
-    <div class="why-row" style="margin-bottom:44px;">
-      <div class="item">
-        <span class="ico2" style="background:var(--taupe);"><svg viewBox="0 0 24 24" fill="none" stroke="#211C15" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8 15c1 1.2 2.4 2 4 2s3-.8 4-2"/></svg></span>
-        Soins visage &amp; corps
-      </div>
-      <div class="item">
-        <span class="ico2" style="background:var(--taupe);"><svg viewBox="0 0 24 24" fill="none" stroke="#211C15" stroke-width="1.6"><path d="M7 11a5 5 0 0 1 10 0v3a5 5 0 0 1-10 0z"/><path d="M9 9c1-1 5-1 6 0"/></svg></span>
-        Massages bien-être
-      </div>
-      <div class="item">
-        <span class="ico2" style="background:var(--taupe);"><svg viewBox="0 0 24 24" fill="none" stroke="#211C15" stroke-width="1.6"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg></span>
-        Regard &amp; beauté
-      </div>
-    </div>
-
-    <div class="institut-cta-row" style="margin-top:0;">
-      <p>Créneaux disponibles en temps réel sur notre agenda en ligne.</p>
-      <a href="https://www.planity.com/nina-maison-de-beaute-38460-cremieu" target="_blank" rel="noopener" class="btn btn-outline-light">Réserver sur Planity</a>
-    </div>
-
-    <div class="price-block">
-      <div class="price-block-head">
-        <h3>La carte des prestations</h3>
-        <span class="hint">Cliquez une catégorie pour dérouler le détail</span>
-      </div>
-
-      <div class="price-accordion">
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Soins du visage <span class="count">12 soins</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Diagnostique de peau — 20 min</span><span class="p">29 €</span></li>
-            <li><span class="l">SDV personnalisé — 1h00</span><span class="p">70 €</span></li>
-            <li><span class="l">SDV personnalisé premium — 1h15</span><span class="p">85 €</span></li>
-            <li><span class="l">Hydraskin — 45 min</span><span class="p">75 €</span></li>
-            <li><span class="l">Peeling — 45 min</span><span class="p">85 €</span></li>
-            <li><span class="l">KaoLift — 45 min</span><span class="p">69 €</span></li>
-            <li><span class="l">Drainage visage — 20 min</span><span class="p">32 €</span></li>
-            <li><span class="l">Radiofréquence global — soin anti-âge — 45 min</span><span class="p">85 €</span></li>
-            <li><span class="l">Macro-exfoliation Bloomea — 35 min</span><span class="p">90 €</span></li>
-            <li><span class="l">Macro-exfoliation + radiofréquence Bloomea — 1h</span><span class="p">140 €</span></li>
-            <li><span class="l">Shirotchampi — 20 min</span><span class="p">30 €</span></li>
-            <li><span class="l">Massage Mukha Abhyanga — 30 min</span><span class="p">45 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Soin du corps <span class="count">11 soins</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Diagnostique minceur — 20 min</span><span class="p">29 €</span></li>
-            <li><span class="l">Drainage corps — 45 min</span><span class="p">70 €</span></li>
-            <li class="sub"><span class="l">Cure de 6 séances</span><span class="p">390 €</span></li>
-            <li><span class="l">Maderothérapie — 45 min</span><span class="p">75 €</span></li>
-            <li class="sub"><span class="l">Cure de 6 séances</span><span class="p">420 €</span></li>
-            <li><span class="l">Soin jambes légères Cryo — 40 min</span><span class="p">70 €</span></li>
-            <li><span class="l">Radiofréquence — 30 min</span><span class="p">39 €</span></li>
-            <li><span class="l">Cure de 5 séances amincissantes <em style="font-style:normal;opacity:.7;">(diagnostic offert)</em></span><span class="p">320 €</span></li>
-            <li><span class="l">Cure de 10 séances amincissantes <em style="font-style:normal;opacity:.7;">(diagnostic offert)</em></span><span class="p">620 €</span></li>
-            <li><span class="l">Protocole amincissant Mesoestetic — 1h</span><span class="p">90 €</span></li>
-            <li><span class="l">Cure de 10 séances <em style="font-style:normal;opacity:.7;">(+ complément offert)</em></span><span class="p">900 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Minceur <span class="count">11 soins</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Diagnostique minceur personnalisé — 30 min</span><span class="p">29 €</span></li>
-            <li><span class="l">Drainage corps — 45 min</span><span class="p">70 €</span></li>
-            <li><span class="l">Maderothérapie — 45 min</span><span class="p">75 €</span></li>
-            <li class="sub"><span class="l">Cure de 6 séances</span><span class="p">430 €</span></li>
-            <li class="sub"><span class="l">Cure de 10 séances</span><span class="p">690 €</span></li>
-            <li><span class="l">Soin jambes légères — 40 min</span><span class="p">70 €</span></li>
-            <li><span class="l">Pressothérapie — 30 min</span><span class="p">20 €</span></li>
-            <li class="sub"><span class="l">Cure de 10 séances</span><span class="p">180 €</span></li>
-            <li><span class="l">Bilan Oracles minceur — 30 min</span><span class="p">29 €</span></li>
-            <li><span class="l">Radiofréquence Bloomea — 20 / 40 min</span><span class="p">48 € / 76 €</span></li>
-            <li><span class="l">Épilation électrique — 15 à 60 min</span><span class="p">45 € à 120 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Épilations <span class="count">12 prestations</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Menton — 10 min</span><span class="p">9 €</span></li>
-            <li><span class="l">Lèvres — 15 min</span><span class="p">12 €</span></li>
-            <li><span class="l">Sourcils — 15 min</span><span class="p">15 €</span></li>
-            <li><span class="l">Joues — 15 min</span><span class="p">11 €</span></li>
-            <li><span class="l">Cuisses — 15 min</span><span class="p">23 €</span></li>
-            <li><span class="l">1/2 jambes — 15 min</span><span class="p">22 €</span></li>
-            <li><span class="l">Jambes complètes — 30 min</span><span class="p">33 €</span></li>
-            <li><span class="l">Maillot simple — 15 min</span><span class="p">20 €</span></li>
-            <li><span class="l">Maillot échancré — 25 min</span><span class="p">29 €</span></li>
-            <li><span class="l">Maillot intégral — 30 min</span><span class="p">33 €</span></li>
-            <li><span class="l">Aisselles — 15 min</span><span class="p">19 €</span></li>
-            <li><span class="l">Bras — 20 min</span><span class="p">23 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Épilation au fil <span class="count">3 prestations</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Sourcils — 20 min</span><span class="p">16 €</span></li>
-            <li><span class="l">Lèvres — 20 min</span><span class="p">16 €</span></li>
-            <li><span class="l">Menton — 10 min</span><span class="p">12 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Onglerie <span class="count">9 soins</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Vernis semi-permanent + manucure hybride (mains / pieds) — 45 min</span><span class="p">34 €</span></li>
-            <li><span class="l">Ongles naturels gel + manucure hybride — 1h</span><span class="p">50 €</span></li>
-            <li><span class="l">Rallongement gel + manucure hybride — 1h15</span><span class="p">60 €</span></li>
-            <li><span class="l">Remplissage + manucure hybride — 50 min</span><span class="p">38 € à 48 €</span></li>
-            <li><span class="l">Dépose + sérum fortifiant — 20 min</span><span class="p">22 €</span></li>
-            <li><span class="l">Soin des pieds — 30 min</span><span class="p">45 €</span></li>
-            <li><span class="l">Soin des pieds + VSP — 1h</span><span class="p">69 €</span></li>
-            <li><span class="l">Soin des mains — 50 min</span><span class="p">60 €</span></li>
-            <li><span class="l">Soin des ongles — 30 min</span><span class="p">25 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Regard <span class="count">6 soins</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Rehaussement de cils + teinture — 1h15</span><span class="p">75 €</span></li>
-            <li><span class="l">Restructuration de sourcils — 35 min</span><span class="p">35 €</span></li>
-            <li><span class="l">Restructuration de sourcils sans teinture — 25 min</span><span class="p">29 €</span></li>
-            <li><span class="l">Rehaussement de sourcils — 45 min</span><span class="p">59 €</span></li>
-            <li><span class="l">Teinture cils ou sourcils seule — 15 min</span><span class="p">18 €</span></li>
-            <li><span class="l">Soin spécifique yeux — 3 séances de 30 min</span><span class="p">250 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Maquillage permanent <span class="count">4 techniques</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Sourcils parfaits — microshading / poil à poil / mixte — 2h30</span><span class="p">320 €</span></li>
-            <li class="sub"><span class="l">Retouche à 4 semaines — 1h</span><span class="p">70 €</span></li>
-            <li class="sub"><span class="l">Retouche annuelle — 1h30</span><span class="p">180 €</span></li>
-            <li><span class="l">Velvet Lips — 2h30</span><span class="p">320 €</span></li>
-            <li class="sub"><span class="l">Retouche à 4 semaines — 1h30</span><span class="p">70 €</span></li>
-            <li class="sub"><span class="l">Retouche annuelle — 2h</span><span class="p">190 €</span></li>
-            <li><span class="l">Contour de bouche — 1h30</span><span class="p">190 €</span></li>
-            <li class="sub"><span class="l">Retouche à 4 semaines — 1h</span><span class="p">70 €</span></li>
-            <li class="sub"><span class="l">Retouche annuelle — 1h30</span><span class="p">180 €</span></li>
-            <li><span class="l">Ras de cils haut — 40 min</span><span class="p">180 €</span></li>
-            <li><span class="l">Ras de cils bas — 40 min</span><span class="p">150 €</span></li>
-            <li><span class="l">Ras de cils haut + bas — 1h</span><span class="p">300 €</span></li>
-            <li class="sub"><span class="l">Retouche à 4 semaines — 40 min</span><span class="p">70 €</span></li>
-            <li class="sub"><span class="l">Retouche annuelle — 40 min</span><span class="p">120 €</span></li>
-          </ul>
-        </details>
-
-        <details class="price-cat">
-          <summary><span class="sum-left">Soin maman / enfant <span class="count">8 soins</span></span><span class="toggle-ico">+</span></summary>
-          <ul class="price-list">
-            <li><span class="l">Massage femme enceinte — 1h</span><span class="p">75 €</span></li>
-            <li><span class="l">Atelier massage bébé — 45 min</span><span class="p">60 €</span></li>
-            <li><span class="l">Rituel du Prince / Princesse (3-6 ans) — 30 min</span><span class="p">30 €</span></li>
-            <li><span class="l">Rituel Super Héros / Jolie Ballerine (6-8 ans) — 30 min</span><span class="p">40 €</span></li>
-            <li><span class="l">Little Gourmandise (8-10 ans) — 35 min</span><span class="p">45 €</span></li>
-            <li><span class="l">Rituel Divin (10-14 ans) — 45 min</span><span class="p">60 €</span></li>
-            <li><span class="l">Spa Party — 1h30</span><span class="p">150 €</span></li>
-            <li><span class="l">Beauty Party — 1h</span><span class="p">18 €</span></li>
-          </ul>
-        </details>
-
-      </div>
-
-      <p class="partners-note">Soins réalisés avec les gammes professionnelles Mesoestetic et Bloomea.</p>
-
-      <div class="gift-row">
-        <p>Envie d'offrir un moment de détente ? Les bons cadeaux sont disponibles en institut, en ligne ou par téléphone.</p>
-        <a href="https://www.planity.com/nina-maison-de-beaute-38460-cremieu" target="_blank" rel="noopener" class="btn btn-taupe">J'achète un bon cadeau</a>
-      </div>
-    </div>
-
-    <div class="discover-strip">
-      <div class="discover-copy">
-        <div class="eyebrow">Rendez-vous découverte</div>
-        <h3>Venez rencontrer l'institut</h3>
-        <p>19 Grande Rue de la Halle, en plein cœur de la cité médiévale de Crémieu. Un rendez-vous découverte permet d'évaluer votre peau, de comprendre vos attentes et de vous orienter vers le soin le plus adapté — sans pression.</p>
-        <a href="https://www.planity.com/nina-maison-de-beaute-38460-cremieu" target="_blank" rel="noopener" class="btn btn-taupe">Réserver mon rendez-vous découverte</a>
-      </div>
-      <div class="discover-map">
-        <div class="map-consent" id="mapConsent">
-          <p class="map-consent-title">Carte de localisation</p>
-          <p class="map-consent-text">19 Grande Rue de la Halle, 38460 Crémieu. La carte est fournie par Google Maps : elle ne se charge qu'après votre clic.</p>
-          <button type="button" class="btn btn-taupe" id="mapLoad">Afficher la carte</button>
-          <a class="map-consent-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=19+Grande+Rue+de+la+Halle,+38460+Cr%C3%A9mieu" target="_blank" rel="noopener">Ouvrir l'itinéraire dans Google Maps</a>
-        </div>
       </div>
     </div>
   </div>
@@ -1426,6 +1617,39 @@
     f.src='https://www.google.com/maps?q=19+Grande+Rue+de+la+Halle,+38460+Cr%C3%A9mieu&output=embed';
     f.referrerPolicy='no-referrer-when-downgrade';
     box.parentNode.replaceChild(f,box);
+  });
+})();
+
+/* Bandeau nouveauté laser : ouvre les rubriques laser */
+(function(){
+  function openId(i){ var d=document.getElementById(i); if(d) d.open=true; }
+  var c=document.getElementById('promoClub');
+  if(c) c.addEventListener('click',function(){ openId('club-nina'); });
+  if(location.hash==='#club-nina') openId('club-nina');
+  function openLaser(){ ['laser-femme','laser-homme'].forEach(function(i){ var d=document.getElementById(i); if(d) d.open=true; }); }
+  var l=document.getElementById('promoLaser');
+  if(l) l.addEventListener('click',openLaser);
+  if(location.hash==='#laser-femme'||location.hash==='#laser-homme') openLaser();
+})();
+
+/* Club Nina : envoi du formulaire d'abonnement (Web3Forms) */
+(function(){
+  var f=document.getElementById('clubForm'), st=document.getElementById('clubStatus');
+  if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=f.querySelector('button[type="submit"]'), label=btn.textContent;
+    var data=new FormData(f);
+    data.set('subject',"Demande d'abonnement Club Nina — "+document.getElementById('c-soin').value);
+    btn.disabled=true; btn.textContent='Envoi en cours…';
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:data})
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(j&&j.success){ f.reset(); st.textContent='Merci ! Votre demande d\'abonnement a bien été envoyée, nous vous recontactons très vite.'; }
+        else throw new Error('send failed');
+      })
+      .catch(function(){ st.textContent="L'envoi n'a pas abouti. Réessayez ou appelez-nous au 09 55 42 61 99."; })
+      .then(function(){ btn.disabled=false; btn.textContent=label; });
   });
 })();
 </script>
